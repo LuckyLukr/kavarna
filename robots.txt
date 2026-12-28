@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://kavarna-2.netlify.app/sitemap.xml
